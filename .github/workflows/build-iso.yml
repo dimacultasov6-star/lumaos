@@ -1,0 +1,35 @@
+name: Build LumaOS ISO
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'os-build/**'
+      - '.github/workflows/build-iso.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
+          sudo docker image prune -af || true
+          df -h
+
+      - name: Build ISO
+        run: |
+          sudo bash os-build/scripts/build.sh
+
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lumaos-iso
+          path: |
+            os-build/out/lumaos-amd64.iso
+            os-build/out/lumaos-amd64.iso.sha256
+          if-no-files-found: error
