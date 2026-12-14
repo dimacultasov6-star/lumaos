@@ -1,0 +1,9 @@
+﻿PRETTY_NAME="LumaOS 1.0 (на базе Ubuntu 24.04 LTS)"
+NAME="LumaOS"
+VERSION_ID="1.0"
+VERSION="1.0"
+ID=lumaos
+ID_LIKE=ubuntu
+HOME_URL="https://lumaos.local"
+SUPPORT_URL="https://lumaos.local"
+BUG_REPORT_URL="https://lumaos.local"

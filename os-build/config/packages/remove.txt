@@ -1,0 +1,11 @@
+﻿# Пакеты для удаления (best-effort)
+rhythmbox
+totem
+aisleriot
+gnome-mahjongg
+gnome-mines
+gnome-sudoku
+whoopsie
+apport
+apport-gtk
+ubuntu-report

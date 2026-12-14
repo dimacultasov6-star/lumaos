@@ -1,0 +1,8 @@
+﻿[Desktop Entry]
+Type=Application
+Name=Менеджер приложений LumaOS
+Comment=Установка и обновление программ
+Exec=gnome-software
+Icon=lumaos-logo
+Terminal=false
+Categories=System;

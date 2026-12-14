@@ -1,0 +1,8 @@
+﻿[Desktop Entry]
+Type=Application
+Name=Настройки LumaOS
+Comment=Параметры системы LumaOS
+Exec=gnome-control-center
+Icon=lumaos-logo
+Terminal=false
+Categories=Settings;

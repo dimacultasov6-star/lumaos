@@ -1,0 +1,45 @@
+﻿# Установка (поверх Ubuntu Desktop live)
+# Базовые утилиты
+ubuntu-restricted-addons
+ubuntu-restricted-extras
+
+# Браузер и медиа
+firefox
+vlc
+ffmpeg
+gstreamer1.0-libav
+gstreamer1.0-plugins-bad
+gstreamer1.0-plugins-ugly
+
+# Офис и графика
+libreoffice
+libreoffice-gtk3
+libreoffice-l10n-ru
+gimp
+evince
+file-roller
+
+# Общение
+telegram-desktop
+
+# Системные/удобства
+gnome-tweaks
+gnome-shell-extension-manager
+gparted
+gnome-disk-utility
+htop
+neofetch
+curl
+wget
+git
+unzip
+p7zip-full
+fonts-noto-core
+fonts-noto-color-emoji
+fonts-dejavu
+
+# Русская локаль/раскладка доп.
+hunspell-ru
+hyphen-ru
+mythes-ru
+console-cyrillic

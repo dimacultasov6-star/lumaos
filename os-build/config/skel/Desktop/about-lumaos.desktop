@@ -1,0 +1,9 @@
+﻿[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Сайт LumaOS (локально)
+Comment=О системе LumaOS
+Exec=xdg-open file:///usr/share/lumaos/about.html
+Icon=help-about
+Terminal=false
+Categories=System;

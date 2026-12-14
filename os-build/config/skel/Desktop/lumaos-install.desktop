@@ -1,0 +1,10 @@
+﻿[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Установить LumaOS
+Comment=Установить LumaOS на диск
+Exec=sh -c "ubiquity gtk_ui || ubuntu-installer || calamares"
+Icon=lumaos-logo
+Terminal=false
+Categories=System;Settings;
+StartupNotify=false
